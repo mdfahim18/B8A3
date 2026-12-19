@@ -19,3 +19,24 @@ FROM
   INNER JOIN users AS u ON b.attendee_id = u.id
   INNER JOIN events AS e ON b.event_id = e.id
 ORDER BY b.id ASC;
+
+
+-- Query 3
+-- Find available tech events starting on or after February 1, 2027 at 09:00 Dhaka time.
+-- Filter by category, available seats, and event date.
+-- Sort by event date and event ID in ascending order.
+
+SELECT
+  e.id AS event_id,
+  e.title,
+  e.available_seats,
+  e.price
+FROM
+  events AS e
+WHERE
+  e.category = 'tech'
+  AND e.date >= TIMESTAMPTZ '2027-02-01 09:00:00+06'
+  AND e.available_seats > 0
+ORDER BY
+  e.date ASC,
+  e.id ASC;
