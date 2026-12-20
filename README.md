@@ -87,7 +87,7 @@ Stores ticket booking records and connects users with events.
 
 ## ERD
 
-[EventHive Entity Relationship Diagram] https://drive.google.com/file/d/1iaTjmejADBPSPSF83FvcjbdABRmweeld/view?usp=sharing
+[EventHive Entity Relationship Diagram] (https://drive.google.com/file/d/1iaTjmejADBPSPSF83FvcjbdABRmweeld/view?usp=sharing)
 
 ---
 
@@ -151,7 +151,7 @@ WHERE removes cancelled bookings. GROUP BY groups bookings by event, while COUNT
 
 ## Viva Video
 
-[EventHive Viva Video](PASTE_YOUR_VIVA_VIDEO_LINK_HERE)
+[EventHive Viva Video](https://drive.google.com/drive/folders/1AX3IhQRGjpeR42hf1hs5YqYEJNy8zktz?usp=sharing)
 
 ---
 
