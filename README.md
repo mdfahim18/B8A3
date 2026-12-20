@@ -87,7 +87,7 @@ Stores ticket booking records and connects users with events.
 
 ## ERD
 
-[EventHive Entity Relationship Diagram] (https://drive.google.com/file/d/1iaTjmejADBPSPSF83FvcjbdABRmweeld/view?usp=sharing)
+[EventHive Entity Relationship Diagram](https://drive.google.com/file/d/1iaTjmejADBPSPSF83FvcjbdABRmweeld/view?usp=sharing)
 
 ---
 
