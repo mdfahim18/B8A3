@@ -20,6 +20,28 @@ FROM
   INNER JOIN events AS e ON b.event_id = e.id
 ORDER BY b.id ASC;
 
+-- Query 2
+-- Events that have never received any booking (no row in bookings).
+-- NOT EXISTS keeps an event out of the result if even one booking points to it,
+-- whether that booking is confirmed or cancelled.
+
+SELECT
+  e.id AS event_id,
+  e.title AS title,
+  e.category AS category
+FROM
+  events AS e
+WHERE
+  NOT EXISTS (
+    SELECT
+      1
+    FROM
+      bookings AS b
+    WHERE
+      e.id = b.event_id
+  )
+ORDER BY
+  e.id ASC;
 
 -- Query 3
 -- Find available tech events starting on or after February 1, 2027 at 09:00 Dhaka time.
